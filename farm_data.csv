@@ -1,0 +1,501 @@
+year,province,crop_type,average_yield_kg_per_hectare,total_farm_value_dollars,avg_rainfall_mm,avg_temperature_c,irrigation_used
+1964,Nova Scotia,Rye,2122,303837.7,328.76,12.18,Yes
+1988,Quebec,Sugar Beets,4536,1018257.58,302.59,10.26,Yes
+2003,Alberta,Canola,2023,1034989.44,434.61,15.44,No
+1970,British Columbia,Potatoes,4570,703031.25,448.2,11.44,Yes
+2021,Ontario,Potatoes,4363,949116.97,452.02,14.11,Yes
+1994,Prince Edward Island,Rye,1421,172346.3,371.46,7.46,Yes
+1984,Quebec,Potatoes,2645,90909.3,230.65,13.57,Yes
+1983,New Brunswick,Soybeans,3680,1248651.72,336.67,10.26,Yes
+1985,British Columbia,Rye,1265,38839.68,544.79,7.3,No
+1953,Saskatchewan,Tomatoes,4024,2568442.8,367.51,11.16,Yes
+1988,Saskatchewan,Soybeans,3733,1315984.32,507.12,11.03,Yes
+1986,Prince Edward Island,Potatoes,4569,1015359.75,377.83,13.21,No
+1983,Prince Edward Island,Wheat,2672,601039.68,527.11,15.9,Yes
+1975,British Columbia,Barley,2572,320982.53,556.14,9.37,Yes
+1987,Ontario,Potatoes,3904,1365154.02,435.85,14.11,No
+1932,Manitoba,Corn,4725,105477.12,322.22,14.94,No
+2004,British Columbia,Corn,4786,1223475.98,514.02,9.04,Yes
+1997,Ontario,Wheat,2509,783621.48,545.55,11.0,No
+2024,Saskatchewan,Soybeans,1837,780147.0,174.06,10.85,Yes
+1928,British Columbia,Potatoes,3893,725349.6,487.78,9.4,No
+1957,Quebec,Rye,1501,277158.67,384.36,15.31,No
+1924,Ontario,Canola,2070,325407.68,332.55,13.49,Yes
+1925,Nova Scotia,Tomatoes,2783,330408.75,351.36,7.3,Yes
+1921,Nova Scotia,Corn,4109,299897.28,375.66,8.83,Yes
+1998,Nova Scotia,Barley,2422,323866.73,652.61,12.25,Yes
+2001,British Columbia,Sugar Beets,3200,1052533.46,465.4,16.74,Yes
+2022,Saskatchewan,Oats,1910,326618.85,357.51,13.18,Yes
+1924,Ontario,Corn,5297,70780.32,401.86,12.3,No
+1947,Saskatchewan,Rye,1886,67637.15,409.54,10.95,Yes
+1963,Prince Edward Island,Oats,2044,100437.48,346.74,15.38,No
+1951,British Columbia,Tomatoes,4031,1681083.7,460.77,9.04,No
+1941,Quebec,Soybeans,3211,123913.68,459.08,14.99,Yes
+2005,Prince Edward Island,Barley,1892,516220.3,254.58,15.62,Yes
+1997,Saskatchewan,Soybeans,2727,436280.22,461.89,11.48,No
+1986,New Brunswick,Wheat,2528,311117.2,412.64,11.35,Yes
+1979,Manitoba,Soybeans,2935,1281751.47,318.51,6.24,Yes
+1986,Nova Scotia,Canola,1444,847854.96,293.48,10.45,Yes
+1944,New Brunswick,Potatoes,3508,727229.0,312.61,14.04,No
+1995,Nova Scotia,Corn,3042,327102.3,284.88,11.5,Yes
+1980,Nova Scotia,Soybeans,3708,1535966.4,315.12,8.28,No
+1976,Nova Scotia,Sugar Beets,3335,108903.29,333.26,16.52,Yes
+1980,British Columbia,Potatoes,4490,1722004.0,470.95,11.51,No
+1945,Manitoba,Wheat,3536,318230.0,402.46,15.15,No
+1922,Quebec,Potatoes,4048,386274.0,328.99,10.8,Yes
+1977,Nova Scotia,Wheat,2796,428883.18,393.1,12.45,Yes
+1972,Ontario,Barley,2631,109809.66,487.14,11.86,No
+1933,British Columbia,Corn,4491,812037.89,405.86,14.39,No
+1984,Nova Scotia,Potatoes,3498,192884.5,511.18,13.04,Yes
+1979,Saskatchewan,Wheat,3095,61297.68,374.81,14.37,No
+1977,Ontario,Rye,1393,134866.77,238.73,10.9,No
+1938,Nova Scotia,Barley,2348,282789.83,368.27,5.3,No
+2008,Ontario,Wheat,2550,382147.6,329.25,12.04,Yes
+1958,New Brunswick,Soybeans,3375,494080.02,488.59,8.0,Yes
+1970,British Columbia,Sugar Beets,2754,442097.7,193.14,12.71,Yes
+1957,Prince Edward Island,Tomatoes,2987,1903745.15,486.46,7.91,No
+2009,Prince Edward Island,Sugar Beets,3703,863326.67,397.69,11.22,No
+1991,Ontario,Oats,1853,246322.08,405.14,11.59,Yes
+1967,Prince Edward Island,Wheat,2592,507911.46,369.97,8.6,No
+1923,Manitoba,Corn,4558,92219.81,444.16,16.37,Yes
+1931,Prince Edward Island,Canola,1984,129563.64,340.66,11.77,No
+1936,Prince Edward Island,Potatoes,4612,1005035.6,455.44,14.02,No
+2016,Ontario,Oats,1682,27236.16,536.43,13.3,Yes
+1989,Manitoba,Sugar Beets,3695,1111908.29,530.3,10.9,No
+2004,Saskatchewan,Rye,1990,215951.23,437.55,11.08,No
+1925,New Brunswick,Potatoes,3143,790453.12,391.46,7.28,No
+1965,Alberta,Tomatoes,2994,332477.75,573.3,12.19,Yes
+2008,Nova Scotia,Potatoes,3373,369264.9,477.95,17.39,Yes
+1975,Prince Edward Island,Canola,1684,507017.4,543.76,17.14,No
+2000,British Columbia,Oats,1618,133101.9,288.32,12.35,Yes
+1921,Prince Edward Island,Tomatoes,3769,632022.65,461.31,8.94,Yes
+1967,Alberta,Canola,1814,412658.4,487.42,16.33,No
+1991,Ontario,Corn,5196,467548.2,500.94,16.72,No
+1986,Alberta,Corn,2883,590404.9,289.94,8.87,No
+1921,British Columbia,Oats,1738,65063.19,383.98,9.57,Yes
+1945,Manitoba,Canola,1890,912910.0,324.68,16.04,Yes
+1946,Ontario,Oats,1672,228359.25,285.51,12.44,Yes
+1923,Manitoba,Soybeans,3133,264368.04,478.98,16.85,Yes
+1997,Alberta,Soybeans,2838,1305044.01,452.14,7.75,No
+1981,Saskatchewan,Tomatoes,2918,700985.95,392.99,8.11,Yes
+1933,Alberta,Canola,1469,130655.12,286.39,21.92,No
+1969,Nova Scotia,Corn,4788,123495.37,517.4,6.82,No
+1981,Nova Scotia,Potatoes,3210,792643.25,494.87,16.01,Yes
+1928,Prince Edward Island,Potatoes,2544,178383.6,215.13,12.32,Yes
+1931,Nova Scotia,Rye,1499,196818.1,601.5,10.26,Yes
+2022,Saskatchewan,Barley,2363,674798.17,345.2,10.73,Yes
+1965,New Brunswick,Soybeans,3007,1178915.25,373.02,8.96,Yes
+1986,Alberta,Tomatoes,4053,903969.6,355.19,12.36,Yes
+1931,Prince Edward Island,Barley,2404,276949.33,358.63,15.48,No
+2004,Saskatchewan,Oats,1901,499491.0,311.61,10.73,Yes
+1938,New Brunswick,Oats,2303,151480.14,521.81,18.46,No
+1927,Manitoba,Potatoes,4577,462215.93,546.46,9.83,No
+1961,New Brunswick,Potatoes,3786,963636.3,350.36,11.14,No
+1957,British Columbia,Tomatoes,3443,616143.8,423.34,14.37,No
+1974,Quebec,Sugar Beets,4688,552838.44,320.75,15.2,No
+1954,Prince Edward Island,Canola,1637,726258.56,558.09,9.41,No
+1979,Manitoba,Canola,1891,731336.4,380.49,12.23,No
+1935,Prince Edward Island,Tomatoes,3340,1552396.5,442.4,10.7,Yes
+1926,New Brunswick,Sugar Beets,2903,518445.89,289.91,18.76,Yes
+2009,British Columbia,Wheat,2518,489922.02,487.85,11.56,Yes
+1970,Saskatchewan,Wheat,2575,653418.0,456.88,9.55,No
+2018,British Columbia,Wheat,3350,166062.6,338.32,10.23,Yes
+1942,New Brunswick,Soybeans,2720,647146.56,382.26,11.88,Yes
+1960,British Columbia,Wheat,2557,177909.2,449.98,10.72,Yes
+1925,Ontario,Oats,2105,142650.9,332.63,8.81,No
+1951,Saskatchewan,Tomatoes,3423,979532.85,372.5,10.45,No
+2002,Prince Edward Island,Rye,1696,379474.37,473.45,7.65,No
+1932,Quebec,Tomatoes,2862,755283.2,310.22,14.68,No
+2016,Saskatchewan,Tomatoes,4073,3759672.0,498.55,12.78,No
+1936,Saskatchewan,Wheat,2902,111067.68,635.56,13.68,Yes
+1938,Saskatchewan,Sugar Beets,3660,398871.98,360.32,12.22,No
+2000,Nova Scotia,Potatoes,3778,1482502.5,460.92,15.35,No
+1948,Alberta,Tomatoes,3130,349478.4,403.26,11.52,No
+1961,Quebec,Tomatoes,2838,1155699.45,357.34,7.22,Yes
+1943,Manitoba,Sugar Beets,3941,313688.5,528.3,15.19,Yes
+1981,British Columbia,Tomatoes,3920,1333901.1,338.2,12.65,Yes
+2013,Alberta,Rye,1062,324147.36,220.07,10.2,Yes
+1922,New Brunswick,Soybeans,2528,614252.16,536.27,4.72,Yes
+1979,New Brunswick,Potatoes,3704,177447.98,340.3,15.73,No
+1967,Ontario,Barley,2856,325489.75,347.45,14.13,No
+1979,Manitoba,Tomatoes,2660,1807710.75,273.8,10.45,Yes
+1937,Prince Edward Island,Corn,3460,122447.05,215.59,14.97,No
+2024,Ontario,Sugar Beets,4626,137202.65,332.9,16.04,No
+1990,Alberta,Potatoes,4605,790070.75,461.07,12.46,Yes
+1978,Manitoba,Potatoes,4027,1038131.1,424.82,17.39,No
+2016,British Columbia,Wheat,2489,303164.96,471.02,10.01,Yes
+1927,British Columbia,Soybeans,2474,230519.73,431.04,7.6,Yes
+1943,British Columbia,Canola,1438,351327.36,212.25,18.48,Yes
+1966,Saskatchewan,Sugar Beets,2834,457524.14,249.5,9.35,No
+1977,Manitoba,Canola,2063,1273879.16,319.51,10.36,Yes
+1942,New Brunswick,Sugar Beets,4512,516886.18,411.83,11.02,Yes
+1946,Saskatchewan,Rye,1476,187062.62,379.48,10.21,No
+1994,Alberta,Oats,1701,268135.74,465.75,16.86,Yes
+2017,British Columbia,Corn,5326,1642684.5,455.0,10.25,No
+2015,Alberta,Canola,1511,1057976.4,555.54,17.58,Yes
+2009,Alberta,Rye,1774,525534.91,429.44,19.24,No
+1941,Ontario,Oats,2322,116123.7,328.93,16.4,No
+1995,British Columbia,Wheat,2487,870205.0,350.32,10.13,Yes
+1975,Quebec,Corn,3932,447301.17,282.82,14.32,Yes
+1960,Manitoba,Corn,4152,233273.88,451.0,18.05,No
+2012,Quebec,Tomatoes,3469,1770921.6,468.86,12.25,No
+1984,Manitoba,Wheat,3534,322860.24,408.39,8.58,Yes
+2017,New Brunswick,Wheat,3147,253007.1,327.42,10.92,Yes
+2003,Manitoba,Wheat,3483,921500.16,440.75,14.76,No
+1955,Quebec,Canola,2110,1012354.2,502.64,14.56,No
+2011,Prince Edward Island,Wheat,2460,305504.5,448.2,13.42,Yes
+1946,British Columbia,Soybeans,3423,77622.3,545.52,10.48,Yes
+2005,Ontario,Soybeans,2963,1313485.2,488.05,11.68,Yes
+1971,Alberta,Corn,4996,1249769.02,412.46,12.46,Yes
+1946,Saskatchewan,Rye,1607,35546.11,488.68,11.26,No
+1951,Saskatchewan,Canola,1163,318764.92,203.08,7.57,No
+1995,Manitoba,Barley,2036,218037.75,343.09,8.42,Yes
+1988,Ontario,Potatoes,3268,162523.2,592.77,9.52,Yes
+1923,Quebec,Canola,1591,620068.24,487.63,9.49,Yes
+2017,British Columbia,Sugar Beets,3429,66715.23,527.42,7.8,No
+1935,Ontario,Potatoes,3973,441919.12,534.57,13.21,No
+1984,Alberta,Rye,1651,197453.38,342.67,9.9,No
+1968,British Columbia,Rye,1539,227247.49,471.58,17.8,Yes
+1933,Saskatchewan,Canola,2132,378084.44,580.5,10.31,Yes
+1921,Quebec,Potatoes,3697,213135.25,398.67,13.26,No
+1934,Prince Edward Island,Potatoes,3819,880744.05,440.5,11.33,Yes
+1927,New Brunswick,Corn,4688,765648.56,441.45,10.61,No
+1978,Manitoba,Rye,1340,259372.8,232.07,11.24,No
+1938,Alberta,Tomatoes,3833,345893.4,419.64,9.1,No
+1997,Ontario,Canola,1089,417996.12,278.82,11.91,Yes
+2001,Prince Edward Island,Tomatoes,4031,1808045.2,360.68,10.77,Yes
+2013,British Columbia,Wheat,1893,241234.56,257.47,12.63,Yes
+1956,Ontario,Canola,1032,257567.68,269.46,12.56,No
+1926,Saskatchewan,Wheat,2514,288735.52,367.71,12.55,Yes
+1921,Alberta,Barley,2359,307571.36,439.15,10.81,No
+1998,Nova Scotia,Barley,1645,411566.26,285.01,9.32,No
+1962,Prince Edward Island,Corn,4909,823987.94,422.95,10.16,Yes
+1924,Manitoba,Potatoes,3589,117091.0,418.2,6.73,No
+2006,Alberta,Potatoes,3906,337083.15,310.1,16.61,Yes
+1989,Ontario,Sugar Beets,2266,494551.8,268.96,10.54,No
+1982,Saskatchewan,Potatoes,3624,602721.0,460.25,17.95,Yes
+2001,Saskatchewan,Corn,5499,1464881.51,467.57,12.38,Yes
+1935,British Columbia,Potatoes,2451,244032.87,250.04,10.47,Yes
+1930,New Brunswick,Soybeans,2888,57212.1,448.39,15.69,No
+2006,New Brunswick,Corn,4142,616795.34,447.38,12.88,No
+1990,Ontario,Corn,4845,1268648.46,353.03,11.99,No
+1996,Alberta,Barley,1604,315997.09,245.07,15.33,Yes
+1987,New Brunswick,Rye,2068,282235.34,417.08,17.87,Yes
+1977,Prince Edward Island,Soybeans,3639,987847.14,349.85,13.07,Yes
+1926,Quebec,Potatoes,4279,341269.65,489.69,9.38,Yes
+1964,Prince Edward Island,Canola,1775,981993.6,460.38,13.36,No
+1926,Prince Edward Island,Wheat,2993,408875.92,378.63,11.12,No
+1922,Alberta,Tomatoes,3737,1516291.2,378.36,11.64,Yes
+1958,Alberta,Sugar Beets,4725,235662.74,331.27,11.53,Yes
+1940,Ontario,Canola,1856,135672.0,425.12,14.52,Yes
+1955,Manitoba,Tomatoes,3408,1691921.25,472.11,17.82,Yes
+1964,Prince Edward Island,Soybeans,1844,460382.4,177.7,16.1,No
+1930,Ontario,Sugar Beets,4738,497595.56,382.4,10.17,Yes
+2017,Saskatchewan,Potatoes,3729,787098.73,324.12,10.03,Yes
+1920,Nova Scotia,Potatoes,2576,493947.5,232.95,11.98,Yes
+1937,Prince Edward Island,Tomatoes,3704,1766559.6,345.83,12.65,Yes
+1935,Quebec,Tomatoes,3438,713069.0,606.24,11.11,No
+1923,Manitoba,Canola,2032,259428.16,383.06,18.94,Yes
+1965,New Brunswick,Oats,1739,116723.55,468.93,11.01,No
+2011,Ontario,Oats,1834,206572.23,526.3,10.34,Yes
+1929,British Columbia,Corn,4840,423069.98,340.99,12.82,Yes
+1969,Alberta,Potatoes,4533,604969.8,451.07,12.72,No
+2007,Alberta,Rye,1746,79608.14,351.4,11.4,Yes
+1938,Saskatchewan,Soybeans,3089,371441.58,387.95,14.82,No
+1998,Alberta,Tomatoes,4113,415656.7,413.19,8.22,No
+2003,British Columbia,Barley,2154,151611.47,350.1,16.73,No
+1978,Alberta,Rye,1549,271449.06,424.29,9.26,Yes
+2022,Prince Edward Island,Oats,1662,26054.97,351.5,14.57,Yes
+2010,Prince Edward Island,Barley,1564,339870.29,238.32,12.16,Yes
+2001,British Columbia,Potatoes,3316,1278805.73,446.71,11.1,Yes
+2022,Ontario,Tomatoes,2805,1019271.8,360.07,12.86,No
+2015,Prince Edward Island,Rye,2147,473828.16,388.36,11.82,No
+2002,Quebec,Sugar Beets,4515,318986.67,360.62,10.53,Yes
+1955,Saskatchewan,Wheat,1563,367019.1,297.59,5.78,No
+1989,Quebec,Sugar Beets,4525,503760.95,455.8,10.31,No
+1979,British Columbia,Oats,1529,174996.99,626.96,11.13,Yes
+1991,Nova Scotia,Oats,1417,38785.37,318.9,7.07,No
+1983,Nova Scotia,Soybeans,2600,807862.23,505.53,17.39,Yes
+1989,Saskatchewan,Soybeans,2582,736655.79,317.33,12.1,No
+1971,British Columbia,Potatoes,3364,267149.2,351.05,10.65,No
+1924,Quebec,Sugar Beets,4564,305382.9,395.82,13.99,Yes
+2000,Prince Edward Island,Soybeans,2816,1370174.4,333.09,10.5,Yes
+2013,Nova Scotia,Oats,2316,643158.99,303.05,11.88,Yes
+2011,Saskatchewan,Corn,4270,262907.3,308.83,14.35,No
+1988,Quebec,Oats,2132,288267.84,409.75,14.97,Yes
+1920,British Columbia,Tomatoes,3110,337515.0,340.29,15.77,Yes
+2010,Prince Edward Island,Tomatoes,2297,782144.5,357.1,7.17,Yes
+2013,Nova Scotia,Oats,1847,514302.54,365.79,19.49,No
+1938,Quebec,Barley,2240,301872.91,364.66,8.71,Yes
+2013,Prince Edward Island,Oats,1973,104069.46,405.57,9.4,Yes
+1941,British Columbia,Soybeans,2547,68723.16,281.11,8.97,No
+1986,Prince Edward Island,Oats,1925,98641.35,549.82,12.03,No
+1992,Manitoba,Tomatoes,3392,1453486.0,386.58,12.03,Yes
+1932,Manitoba,Wheat,1950,405184.64,275.63,5.91,No
+1956,Nova Scotia,Barley,2074,361962.1,547.86,16.84,No
+2022,British Columbia,Potatoes,4096,269356.9,442.17,16.32,No
+1983,Ontario,Rye,1564,71474.85,344.75,13.53,No
+1966,Prince Edward Island,Soybeans,3288,929773.26,339.26,9.54,Yes
+1971,Quebec,Sugar Beets,3979,1002382.7,450.99,13.98,No
+1985,Nova Scotia,Rye,2035,484133.76,348.97,12.0,Yes
+1997,Prince Edward Island,Barley,2410,176020.48,334.91,12.63,Yes
+1963,Ontario,Soybeans,3506,751346.31,386.43,9.93,No
+1938,Manitoba,Soybeans,2648,284824.86,452.25,15.51,No
+1951,Alberta,Oats,1775,314327.3,341.72,16.29,No
+1992,British Columbia,Oats,2316,421443.0,429.23,12.0,No
+2014,New Brunswick,Potatoes,3343,439759.2,379.69,6.98,Yes
+1984,New Brunswick,Oats,1783,271670.1,401.72,11.7,Yes
+1949,New Brunswick,Potatoes,3762,1133255.32,512.35,13.15,No
+1946,Nova Scotia,Wheat,3433,161033.04,376.04,17.25,No
+1933,Nova Scotia,Oats,2285,109232.58,508.12,9.57,No
+2016,Saskatchewan,Oats,1124,62477.94,166.17,10.7,No
+1980,Nova Scotia,Potatoes,3877,207636.0,413.48,9.18,Yes
+1940,Alberta,Soybeans,2767,396108.0,347.66,12.6,No
+1989,Alberta,Oats,1956,131850.42,350.94,10.1,Yes
+2022,British Columbia,Sugar Beets,2988,1082173.99,280.57,13.71,Yes
+2014,Quebec,Barley,2057,502747.12,333.28,15.39,No
+2021,Saskatchewan,Wheat,2948,274397.16,558.46,14.1,No
+1940,Manitoba,Sugar Beets,4390,75680.04,375.01,11.22,Yes
+1979,Alberta,Tomatoes,2591,1989749.85,481.95,3.87,Yes
+1934,Nova Scotia,Tomatoes,3464,1200762.0,483.82,16.38,Yes
+1996,Alberta,Canola,1985,104037.12,405.98,15.67,No
+2023,Prince Edward Island,Corn,5671,1744320.94,478.56,10.28,Yes
+1972,Quebec,Sugar Beets,3226,323317.38,247.4,11.71,No
+1955,Alberta,Corn,4898,392282.19,507.63,14.21,Yes
+1964,Alberta,Canola,2099,621561.6,442.26,13.87,No
+2022,Prince Edward Island,Barley,2101,684852.92,451.71,11.93,No
+1976,Prince Edward Island,Wheat,3126,624686.4,307.61,12.1,Yes
+2013,Nova Scotia,Potatoes,2689,305692.7,295.32,11.85,Yes
+1981,British Columbia,Corn,5636,391963.19,493.97,14.0,Yes
+2021,Ontario,Oats,1286,185579.28,294.79,11.71,Yes
+1931,Ontario,Sugar Beets,4376,855581.23,465.28,10.71,No
+2005,Ontario,Barley,2219,456166.53,377.29,12.02,No
+1933,Nova Scotia,Barley,2675,409603.3,489.56,8.71,Yes
+1930,Saskatchewan,Barley,2076,251883.39,273.35,13.84,No
+2018,Nova Scotia,Wheat,2661,756724.32,320.45,11.64,No
+2006,Ontario,Oats,2097,160079.04,314.7,15.42,No
+1967,Alberta,Wheat,1915,73744.02,283.48,11.44,No
+2002,British Columbia,Soybeans,2966,957023.34,403.17,8.63,No
+1976,Nova Scotia,Barley,2278,133270.96,527.19,7.92,No
+2024,Manitoba,Oats,1852,222223.32,437.94,10.19,No
+1989,Alberta,Canola,1207,561931.76,431.18,7.8,Yes
+2000,New Brunswick,Wheat,2091,674895.6,443.89,7.63,No
+2013,Manitoba,Wheat,2482,362075.72,334.07,14.39,Yes
+1936,Saskatchewan,Rye,1726,63245.06,306.07,12.32,Yes
+2005,Ontario,Wheat,3378,637128.9,537.62,12.96,No
+1976,New Brunswick,Tomatoes,3126,1685408.4,470.51,13.66,No
+2004,Prince Edward Island,Oats,1615,407326.32,301.28,6.36,Yes
+1991,Alberta,Barley,2649,446846.6,457.81,16.4,Yes
+1928,Alberta,Barley,2589,358012.66,449.0,13.11,No
+1975,Prince Edward Island,Wheat,3313,229592.2,345.62,14.79,No
+1980,Nova Scotia,Wheat,3007,258649.6,504.71,12.73,No
+1959,New Brunswick,Sugar Beets,4601,617040.6,389.89,12.12,No
+1970,Saskatchewan,Canola,1577,113154.0,352.53,10.35,No
+2020,Alberta,Sugar Beets,3315,464086.4,413.53,12.94,No
+1944,Quebec,Tomatoes,3892,1183617.2,328.12,13.57,Yes
+2013,Nova Scotia,Rye,1155,121342.96,191.6,10.51,Yes
+1949,Quebec,Soybeans,2720,534319.29,474.26,12.03,Yes
+2015,British Columbia,Corn,5725,794284.92,300.55,9.26,Yes
+1950,Saskatchewan,Rye,1909,377551.2,401.81,15.11,No
+1947,Saskatchewan,Soybeans,1941,360791.76,174.49,7.08,Yes
+1965,New Brunswick,Soybeans,3468,416234.1,333.63,11.67,No
+2020,Alberta,Canola,1994,546624.0,548.7,13.99,No
+1939,New Brunswick,Soybeans,2066,494352.18,323.0,7.28,No
+1993,British Columbia,Barley,2584,718089.27,419.15,15.95,No
+1982,Quebec,Canola,2158,1149973.2,334.09,14.14,Yes
+1993,Prince Edward Island,Sugar Beets,4212,170887.84,465.03,11.5,No
+1986,Saskatchewan,Canola,2077,1344028.96,376.72,12.41,Yes
+1960,New Brunswick,Canola,1377,108729.6,280.13,17.6,Yes
+2016,New Brunswick,Oats,2198,426499.92,422.64,11.67,No
+1935,Manitoba,Oats,1933,279855.38,441.52,14.53,No
+1925,Nova Scotia,Oats,1946,101496.15,361.21,14.86,No
+1986,New Brunswick,Barley,2272,289771.43,515.97,14.14,No
+1977,Ontario,Potatoes,2327,846096.55,266.98,15.79,Yes
+1928,Ontario,Sugar Beets,3976,527928.3,439.66,9.6,Yes
+1954,Nova Scotia,Soybeans,2616,924037.2,620.57,12.25,No
+2002,Prince Edward Island,Soybeans,3539,1503651.24,451.24,10.91,No
+1999,Saskatchewan,Rye,1668,155506.61,449.23,8.27,Yes
+1958,New Brunswick,Wheat,3019,506862.96,561.66,11.16,Yes
+1930,New Brunswick,Oats,1527,102966.6,502.43,7.61,Yes
+2024,British Columbia,Wheat,3556,121131.12,386.85,11.4,Yes
+1988,Alberta,Sugar Beets,4632,827446.2,302.24,11.16,No
+2007,Ontario,Barley,1732,241775.67,531.11,7.66,No
+1957,British Columbia,Corn,4880,473590.37,471.72,13.92,No
+1968,Ontario,Soybeans,1740,648510.84,193.48,5.66,No
+1931,Prince Edward Island,Wheat,3513,639388.86,359.98,14.05,Yes
+1962,Manitoba,Tomatoes,3873,1173047.8,487.28,8.11,No
+1927,Ontario,Wheat,2874,217113.7,443.51,15.34,No
+1993,British Columbia,Sugar Beets,3238,312764.62,314.54,10.38,No
+1976,Ontario,Canola,1736,893043.84,347.41,20.12,No
+1923,Prince Edward Island,Barley,2004,84223.1,525.16,14.64,No
+1986,Nova Scotia,Potatoes,3361,1190709.7,431.23,7.48,No
+1973,Prince Edward Island,Corn,4299,676151.06,404.21,14.84,Yes
+1978,British Columbia,Canola,1919,1156073.36,303.13,12.03,Yes
+1957,Alberta,Corn,5736,529800.37,483.44,12.13,No
+1943,Manitoba,Rye,2023,276726.38,376.99,10.97,Yes
+1978,Prince Edward Island,Rye,1832,377746.4,501.38,15.13,No
+1936,Manitoba,Canola,1590,450956.96,320.07,13.18,Yes
+1947,Ontario,Wheat,2621,646681.46,440.36,13.59,Yes
+1924,Ontario,Corn,4149,475763.18,410.48,16.33,No
+1934,Quebec,Tomatoes,4135,1871161.8,437.94,9.35,No
+1977,Quebec,Corn,5112,1025905.82,382.35,8.01,Yes
+1946,Prince Edward Island,Wheat,3143,453330.36,518.28,12.6,No
+1948,Prince Edward Island,Sugar Beets,4572,869058.18,395.87,14.2,No
+1961,Alberta,Barley,2985,623526.82,402.86,12.12,Yes
+2000,Quebec,Canola,1893,1179367.2,482.98,9.27,No
+2018,Prince Edward Island,Soybeans,3076,1444263.48,356.91,9.67,No
+1967,Alberta,Corn,3730,266775.01,232.81,12.76,Yes
+1927,Saskatchewan,Soybeans,3130,180559.29,399.53,14.6,No
+1976,British Columbia,Barley,2719,676387.3,524.15,14.51,No
+1996,Prince Edward Island,Potatoes,3766,681159.6,319.33,12.73,No
+1938,New Brunswick,Barley,1416,130239.55,290.36,6.93,Yes
+1950,New Brunswick,Sugar Beets,4118,878742.02,353.72,15.42,Yes
+1994,Prince Edward Island,Rye,1989,552529.34,435.57,10.19,Yes
+1954,Quebec,Soybeans,3387,136905.12,429.2,13.34,Yes
+1957,Prince Edward Island,Potatoes,4555,880293.5,319.02,13.77,No
+2017,Manitoba,Soybeans,2920,943176.9,329.09,14.73,Yes
+1994,New Brunswick,Sugar Beets,3254,163742.87,348.87,12.37,No
+1943,British Columbia,Sugar Beets,3191,642497.39,192.6,12.14,No
+1998,Saskatchewan,Oats,2342,225526.89,370.62,15.89,No
+1972,Saskatchewan,Rye,1466,192074.5,310.98,16.74,Yes
+2000,British Columbia,Sugar Beets,3914,549556.38,396.28,12.97,Yes
+1983,Alberta,Canola,2021,1211383.4,423.89,12.61,Yes
+2003,Alberta,Barley,2769,460144.9,370.74,17.05,No
+2002,Nova Scotia,Tomatoes,2813,1188787.6,554.73,11.98,No
+1974,British Columbia,Barley,1998,107696.67,186.78,12.83,Yes
+1937,Prince Edward Island,Tomatoes,3953,1971941.4,378.69,11.86,No
+2019,British Columbia,Tomatoes,3752,857451.2,485.76,12.53,Yes
+2001,Quebec,Sugar Beets,3942,469681.42,442.49,16.02,Yes
+1993,Nova Scotia,Wheat,2945,66487.36,349.42,17.15,Yes
+1948,British Columbia,Sugar Beets,4686,251643.9,397.92,16.15,No
+2017,Alberta,Wheat,2731,150705.0,479.9,15.74,No
+2020,Prince Edward Island,Sugar Beets,2070,354167.6,298.29,5.62,No
+1968,Nova Scotia,Rye,1597,49297.02,568.91,10.68,No
+1979,British Columbia,Potatoes,3887,323322.53,334.95,9.62,Yes
+2012,Saskatchewan,Soybeans,3278,554186.88,369.36,13.7,Yes
+1982,British Columbia,Barley,2561,509098.93,550.24,11.66,No
+1992,Ontario,Rye,1775,333608.45,447.47,15.24,No
+1978,Quebec,Rye,2134,87448.58,593.77,17.3,No
+1955,Prince Edward Island,Corn,5253,711892.8,494.84,14.25,Yes
+2022,Nova Scotia,Sugar Beets,4040,1479522.13,411.45,12.52,Yes
+1996,Saskatchewan,Corn,5433,1328934.82,474.93,13.97,Yes
+1982,New Brunswick,Wheat,3509,157233.96,534.34,14.82,Yes
+1997,New Brunswick,Oats,1738,386703.4,321.09,9.57,Yes
+1966,Ontario,Barley,1709,65849.94,567.63,7.57,No
+2003,Prince Edward Island,Barley,1296,186339.57,262.87,7.5,No
+1924,Ontario,Wheat,3277,578466.72,469.44,15.43,Yes
+1929,Manitoba,Tomatoes,3686,1775479.2,301.75,10.54,No
+2015,Alberta,Wheat,2878,238875.0,372.79,18.48,Yes
+2006,Manitoba,Tomatoes,3303,1530826.5,303.85,10.82,No
+1943,Alberta,Sugar Beets,4686,127394.54,474.48,9.52,No
+1987,Alberta,Tomatoes,3699,2956776.75,390.15,11.4,No
+2007,Prince Edward Island,Soybeans,2630,483761.52,383.49,13.15,No
+1982,Quebec,Corn,3165,106827.66,298.26,11.74,Yes
+1986,New Brunswick,Soybeans,2592,751915.26,461.65,13.46,Yes
+1929,New Brunswick,Rye,1739,113318.14,500.14,11.39,Yes
+1970,New Brunswick,Rye,1770,216660.0,384.04,9.17,Yes
+1950,Nova Scotia,Rye,1463,130646.88,441.88,10.79,No
+1930,British Columbia,Rye,1665,271627.84,381.83,16.63,No
+2015,Alberta,Soybeans,3729,1981880.55,538.83,10.69,Yes
+2016,Saskatchewan,Tomatoes,3580,904853.6,584.04,15.66,No
+1964,Quebec,Oats,2301,388949.04,436.66,9.96,No
+1976,Nova Scotia,Potatoes,4699,229004.1,410.91,13.58,Yes
+1988,Quebec,Soybeans,3530,1620455.76,443.04,15.0,Yes
+1986,Manitoba,Oats,2051,244781.94,398.44,8.9,No
+2018,Alberta,Corn,5963,1408507.06,487.88,12.03,Yes
+2001,Prince Edward Island,Tomatoes,2388,1623361.85,272.27,12.28,Yes
+1946,Ontario,Barley,2595,511736.65,430.2,11.49,Yes
+1923,Manitoba,Sugar Beets,3755,369808.42,436.21,18.58,Yes
+1967,Prince Edward Island,Corn,4255,762913.24,361.47,15.31,Yes
+2007,Quebec,Canola,1263,709126.44,282.67,11.53,No
+1922,Prince Edward Island,Potatoes,3533,448800.0,355.9,14.43,Yes
+2002,Quebec,Rye,1949,35698.21,441.0,12.59,Yes
+1925,Nova Scotia,Potatoes,2619,676990.12,616.13,7.96,Yes
+1962,Quebec,Oats,2106,31745.52,370.28,10.96,No
+1959,Nova Scotia,Rye,2112,422126.32,492.16,18.42,Yes
+1981,Alberta,Potatoes,4475,1263640.7,430.15,16.02,No
+1921,Manitoba,Canola,1655,300285.12,406.29,16.18,No
+1922,Prince Edward Island,Corn,5738,513747.68,432.43,12.68,No
+1970,Manitoba,Sugar Beets,2923,630682.2,364.02,3.98,Yes
+1972,Quebec,Potatoes,3421,1195058.2,377.48,3.72,Yes
+1937,New Brunswick,Barley,2884,342754.42,495.13,17.8,No
+1939,Nova Scotia,Corn,5233,726988.37,418.77,10.39,No
+1973,British Columbia,Rye,1866,201602.59,347.41,8.28,Yes
+1931,New Brunswick,Tomatoes,3970,1227332.55,386.01,10.5,Yes
+1939,Saskatchewan,Potatoes,2777,184149.52,280.02,11.59,No
+1971,British Columbia,Sugar Beets,2386,360357.88,202.44,8.93,Yes
+1943,Alberta,Potatoes,3317,622705.95,423.58,14.26,No
+2014,Ontario,Canola,1556,1154400.88,301.23,11.83,No
+1978,Quebec,Canola,1887,317093.36,457.71,13.27,Yes
+2023,New Brunswick,Canola,1921,173362.0,448.48,10.62,Yes
+2008,Alberta,Soybeans,1827,247928.76,226.46,11.83,No
+2019,Ontario,Oats,1456,418479.09,272.71,19.06,Yes
+1996,Nova Scotia,Corn,3713,1173655.3,267.45,12.18,Yes
+1984,Saskatchewan,Sugar Beets,4503,498687.76,353.54,10.27,Yes
+1956,Nova Scotia,Soybeans,2935,180030.0,385.42,13.55,No
+2021,Prince Edward Island,Soybeans,2810,544943.16,413.51,13.44,Yes
+1954,British Columbia,Canola,1571,64116.32,414.89,11.34,Yes
+1990,Ontario,Wheat,2905,204265.2,357.95,9.52,Yes
+1993,Saskatchewan,Oats,1955,409768.66,486.19,11.68,Yes
+1973,Saskatchewan,Barley,2630,578285.53,539.07,13.38,Yes
+1928,Quebec,Oats,2375,380118.42,370.66,12.24,Yes
+1975,Quebec,Soybeans,2179,475481.1,373.84,7.92,Yes
+1970,Quebec,Tomatoes,3666,254190.0,569.85,10.61,Yes
+1926,Quebec,Tomatoes,4015,474169.8,436.96,10.16,No
+1954,Manitoba,Potatoes,4123,386003.75,332.86,11.28,No
+2019,New Brunswick,Soybeans,1938,277181.13,253.47,12.22,No
+1996,Prince Edward Island,Canola,1824,1087461.76,464.36,8.71,No
+1925,Manitoba,Sugar Beets,3681,71696.31,531.29,11.0,Yes
+2012,Prince Edward Island,Corn,5111,687415.68,507.73,12.47,Yes
+1952,Saskatchewan,Sugar Beets,3756,894385.4,391.66,11.51,No
+2007,Quebec,Soybeans,3401,622928.79,542.16,10.24,No
+1994,Prince Edward Island,Rye,1684,174773.95,360.29,6.36,No
+2001,Manitoba,Oats,2032,236525.37,435.24,14.11,No
+1942,New Brunswick,Corn,4310,376460.28,484.81,10.18,Yes
+2024,British Columbia,Soybeans,2217,1295408.16,472.35,7.82,No
+2008,Quebec,Soybeans,2697,422018.64,337.27,13.68,No
+1970,Nova Scotia,Sugar Beets,3334,267144.75,541.56,11.1,Yes
+1990,Prince Edward Island,Canola,1047,86428.0,252.22,10.89,Yes
+1965,Manitoba,Barley,2478,34736.78,394.08,16.54,Yes
+1995,Nova Scotia,Sugar Beets,4159,1114204.17,388.04,11.44,Yes
+2002,Saskatchewan,Sugar Beets,4508,1211147.21,404.82,10.31,No
+1992,Alberta,Tomatoes,2934,350553.2,554.44,11.03,Yes
+1966,British Columbia,Oats,2047,28940.85,332.79,13.9,Yes
+1920,Alberta,Potatoes,4599,937632.5,403.17,9.65,No
+2012,Ontario,Corn,5621,443556.86,379.23,12.93,Yes
+2023,British Columbia,Potatoes,4613,898604.88,464.61,19.32,Yes
+1953,Alberta,Canola,1412,52412.64,513.32,7.92,No
+1946,Nova Scotia,Rye,1608,209714.4,452.78,8.35,Yes
+2020,Ontario,Sugar Beets,3738,534538.4,447.17,9.21,No
+1950,Manitoba,Rye,1588,25835.68,343.4,10.92,No
+1979,Quebec,Canola,2000,770679.36,357.42,10.64,Yes
+2018,Nova Scotia,Sugar Beets,4786,1472695.09,350.74,9.81,No
+1974,Nova Scotia,Tomatoes,3509,1618755.6,373.63,8.68,Yes
+1955,Manitoba,Corn,4962,305662.41,474.11,8.65,No
+1930,Ontario,Rye,1516,239942.56,408.32,12.57,No
+2010,Manitoba,Canola,1419,967282.4,296.81,15.35,Yes
+2003,Manitoba,Corn,3340,224054.59,349.56,6.87,Yes
+1953,Quebec,Tomatoes,3309,490816.55,383.88,11.75,Yes
+1955,New Brunswick,Barley,2999,591830.01,500.89,8.44,Yes
+1997,Ontario,Canola,1512,635812.32,532.74,13.58,Yes
+1969,Saskatchewan,Tomatoes,3723,920738.05,307.25,12.23,No
+1996,Saskatchewan,Soybeans,2329,800321.28,298.79,10.96,Yes
+1920,British Columbia,Tomatoes,3662,1392550.0,542.06,8.78,Yes
+1996,Ontario,Oats,1456,353849.76,252.74,13.76,No
+1964,Prince Edward Island,Wheat,2545,622569.6,461.36,12.88,No
+1920,Prince Edward Island,Rye,1664,33112.0,378.78,13.82,No
+2021,Nova Scotia,Barley,2830,543952.23,305.81,12.51,No
+2005,Manitoba,Tomatoes,2894,310393.0,528.92,11.23,No
+1962,Manitoba,Tomatoes,3354,1933365.5,369.49,11.46,No
+1992,British Columbia,Wheat,3149,903196.08,405.5,13.47,No
+1978,Manitoba,Oats,2238,331932.72,552.59,10.68,Yes
+1976,Saskatchewan,Corn,4318,796390.92,456.59,7.36,Yes
+1965,Saskatchewan,Potatoes,4576,725228.38,521.47,10.4,Yes
+2017,British Columbia,Corn,5745,1352093.35,385.22,14.52,Yes
+1955,Manitoba,Canola,1407,137824.2,586.99,3.3,No
+1921,British Columbia,Sugar Beets,2581,456002.38,479.89,6.27,No
+1983,Prince Edward Island,Sugar Beets,4387,1090754.11,468.3,9.93,No
+1953,Nova Scotia,Soybeans,2996,636013.98,419.15,16.85,Yes
+1961,Manitoba,Oats,1827,308185.11,360.8,11.4,No
+1967,Manitoba,Soybeans,2560,330039.99,377.44,16.74,Yes
+1979,Manitoba,Soybeans,2714,724419.9,459.41,10.26,Yes
